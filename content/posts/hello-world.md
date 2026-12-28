@@ -2,7 +2,7 @@
 title:
   en: "Hello, world"
   ko: "Hello, world"
-date: 2026-12-27
+date: 2026-12-28
 description:
   en: "Why I am starting a blog again, and what I plan to write about."
   ko: "블로그를 다시 시작하는 이유와 앞으로 쓸 이야기."
